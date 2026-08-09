@@ -2,7 +2,7 @@
 
 > 为 MiniMax H3 视频创作打造的桌面工作台：统一管理提示词、参考素材、ComfyUI / RunningHub 工作流、任务队列与生成结果。
 
-![Version](https://img.shields.io/badge/version-v0.1.9-f97316)
+![Version](https://img.shields.io/badge/version-v0.1.10-f97316)
 ![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows-2563eb)
 ![Distribution](https://img.shields.io/badge/client-freeware-16a34a)
 ![Source](https://img.shields.io/badge/source-proprietary-52525b)
@@ -26,6 +26,20 @@ MiniMax H3 Studio 是由 **HooToo** 开发的桌面视频创作工具。它把�
 你可以在一个界面中完成素材编排、分镜撰写、提示词优化、生成参数设置、算力选择、任务提交、进度查看和结果管理。无论使用自己的本地 ComfyUI，还是通过 RunningHub 调用云端工作流，都不需要反复修改工作流 JSON。
 
 本软件是工作流客户端，不提供 MiniMax H3 模型、GPU 算力或第三方 API 额度。
+
+## 界面预览
+
+### H3 工作台
+
+集中完成多模态素材编排、分镜提示词、生成参数和本地 / 云端算力选择。
+
+![MiniMax H3 Studio 工作台](assets/screenshots/h3-studio-workbench.png)
+
+### ComfyUI 工作流设置
+
+支持多个 ComfyUI 服务地址，并为五种创作模式分别导入 API 工作流、识别节点和维护参数映射。
+
+![MiniMax H3 Studio ComfyUI 工作流设置](assets/screenshots/h3-studio-comfyui-settings.png)
 
 ## 核心能力
 
